@@ -2,9 +2,9 @@
 
 `AN EDITORIAL PROFILE · SAYAN1112`
 
-<img src="https://www.gitskins.com/api/section/hero?username=sayan1112&theme=aurora&label=Sayan%20Dutta&mode=dark" alt="Sayan Dutta" width="100%" />
+<img src="assets/hero.svg" alt="Sayan Dutta" width="100%" />
 
-<img src="https://www.gitskins.com/api/section/wordmark?username=sayan1112&theme=aurora&label=Sayan%20Dutta&v=cinematic-hero-wordmark-1&mode=dark" alt="SAYAN DUTTA" width="100%" />
+<img src="assets/wordmark.svg" alt="SAYAN DUTTA" width="100%" />
 
 **Frontend or full-stack engineer · Pune**
 
@@ -48,7 +48,7 @@ Hi, I'm Sayan Dutta · B.Tech CSE (AI) Student | Pune · Interested in AI, Machi
 
 *The ideas, experiments, and decisions moving the work forward.*
 
-<img src="https://www.gitskins.com/api/section/highlights?username=sayan1112&theme=aurora&items=JavaScript%3A%3ACurrent%20focus%7CCSS%3A%3AIn%20the%20active%20build%20queue%7CTypeScript%3A%3AIn%20the%20active%20build%20queue&v=cinematic-highlights-2&mode=dark" alt="Highlights" width="100%" />
+<img src="assets/highlights.svg" alt="Highlights" width="100%" />
 
 ─────── ◇ ───────
 
@@ -56,13 +56,13 @@ Hi, I'm Sayan Dutta · B.Tech CSE (AI) Student | Pune · Interested in AI, Machi
 
 *JavaScript · CSS · TypeScript · HTML · Python · Shell · EJS · PLpgSQL · tools chosen for the work, not the trend*
 
-<img src="https://www.gitskins.com/api/section/stack?username=sayan1112&theme=aurora&v=cinematic-stack-2&mode=dark" alt="Tech stack" width="100%" />
+<img src="assets/stack.svg" alt="Tech stack" width="100%" />
 
 ─────── ◇ ───────
 
 ### Featured reel
 
-<img src="https://www.gitskins.com/api/section/projects?username=sayan1112&theme=aurora&repos=sayan1112%2Fzepto-question%2Csayan1112%2Fweather-appp%2Csayan1112%2Fv0-next-js-weather-app-6k%2Csayan1112%2Fv0-next-js-weather-app&v=cinematic-projects-2&mode=dark" alt="Featured projects" width="100%" />
+<img src="assets/projects.svg" alt="Featured projects" width="100%" />
 
 </div>
 
@@ -113,13 +113,13 @@ A selected scene from this public body of work.
 
 ### Contribution trail
 
-<img src="https://www.gitskins.com/api/section/heatmap?username=sayan1112&theme=aurora&style=snake&v=cinematic-snake-1&mode=dark" alt="Contribution snake" width="100%" />
+<img src="assets/snake.svg" alt="Contribution snake" width="100%" />
 
 ─────── ◇ ───────
 
 ### Play the next move
 
-<img src="https://www.gitskins.com/api/section/chess?username=sayan1112&theme=aurora&v=cinematic-chess-1&mode=dark" alt="Chess" width="100%" />
+<img src="assets/chess.svg" alt="Chess" width="100%" />
 
 ─────── ◇ ───────
 
@@ -129,10 +129,10 @@ A selected scene from this public body of work.
 
 I enjoy working with people who care about the details, share the context, and ship something useful.
 
-<img src="https://www.gitskins.com/api/section/social?username=sayan1112&theme=aurora&v=cinematic-social-2&mode=dark" alt="Contact" width="100%" />
+<img src="assets/social.svg" alt="Contact" width="100%" />
 
 [GitHub](https://github.com/sayan1112)
 
-*Sayan Dutta · cinematic profile generated with GitSkins*
+*Sayan Dutta · cinematic profile*
 
 </div>
