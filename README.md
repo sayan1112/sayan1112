@@ -2,9 +2,9 @@
 
 `AN EDITORIAL PROFILE · SAYAN1112`
 
-<img src="assets/hero.svg" alt="Sayan Dutta" width="100%" />
+<img src="assets/hero-3d.svg" alt="Sayan Dutta" width="100%" />
 
-<img src="assets/wordmark.svg" alt="SAYAN DUTTA" width="100%" />
+<img src="assets/wordmark-3d.svg" alt="SAYAN DUTTA" width="100%" />
 
 **Frontend or full-stack engineer · Pune**
 
@@ -48,7 +48,7 @@ Hi, I'm Sayan Dutta · B.Tech CSE (AI) Student | Pune · Interested in AI, Machi
 
 *The ideas, experiments, and decisions moving the work forward.*
 
-<img src="assets/highlights.svg" alt="Highlights" width="100%" />
+<img src="assets/highlights-3d.svg" alt="Highlights" width="100%" />
 
 ─────── ◇ ───────
 
@@ -56,13 +56,13 @@ Hi, I'm Sayan Dutta · B.Tech CSE (AI) Student | Pune · Interested in AI, Machi
 
 *JavaScript · CSS · TypeScript · HTML · Python · Shell · EJS · PLpgSQL · tools chosen for the work, not the trend*
 
-<img src="assets/stack.svg" alt="Tech stack" width="100%" />
+<img src="assets/stack-3d.svg" alt="Tech stack" width="100%" />
 
 ─────── ◇ ───────
 
 ### Featured reel
 
-<img src="assets/projects.svg" alt="Featured projects" width="100%" />
+<img src="assets/projects-3d.svg" alt="Featured projects" width="100%" />
 
 </div>
 
@@ -113,13 +113,13 @@ A selected scene from this public body of work.
 
 ### Contribution trail
 
-<img src="assets/snake.svg" alt="Contribution snake" width="100%" />
+<img src="assets/snake-3d.svg" alt="Contribution snake" width="100%" />
 
 ─────── ◇ ───────
 
 ### Play the next move
 
-<img src="assets/chess.svg" alt="Chess" width="100%" />
+<img src="assets/chess-3d.svg" alt="Chess" width="100%" />
 
 ─────── ◇ ───────
 
@@ -129,7 +129,7 @@ A selected scene from this public body of work.
 
 I enjoy working with people who care about the details, share the context, and ship something useful.
 
-<img src="assets/social.svg" alt="Contact" width="100%" />
+<img src="assets/social-3d.svg" alt="Contact" width="100%" />
 
 [GitHub](https://github.com/sayan1112)
 
